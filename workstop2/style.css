@@ -1,0 +1,128 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+
+body { 
+    font-family: sans-serif; 
+    line-height: 1.5; 
+    color: #333; 
+    background: #f4f4f4; 
+    padding: 20px; 
+}
+
+main { 
+    max-width: 800px; 
+    margin: 0 auto; 
+}
+
+header { 
+    background: #1a365d; 
+    color: white; 
+    padding: 20px; 
+    border-radius: 8px;
+    display: flex;         
+    align-items: center;
+    gap: 20px;   
+}
+
+.profile-img { 
+    width: 120px; 
+    height: 120px; 
+    border-radius: 50%;
+    object-fit: cover; 
+}
+
+nav { 
+    background: #333; 
+    margin: 15px 0; 
+    border-radius: 4px; 
+}
+
+nav ul { 
+    list-style: none; 
+    display: flex; 
+    justify-content: center; 
+}
+
+nav ul li a { 
+    display: block; 
+    color: white; 
+    text-decoration: none; 
+    padding: 10px 15px; 
+}
+
+nav ul li a:hover { 
+    background: #3182ce; 
+}
+
+section { 
+    background: white; 
+    padding: 20px; 
+    margin-bottom: 15px; 
+    border-radius: 8px; 
+}
+
+h2 { 
+    color: #1a365d; 
+    margin-bottom: 10px; 
+    border-bottom: 2px solid #3182ce; 
+    padding-bottom: 5px; 
+}
+
+/* ตาราง Education */
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 10px; 
+}
+
+th, td { 
+    border: 1px solid #ddd; 
+    padding: 8px; 
+    text-align: left; 
+}
+
+th { 
+    background: #f2f2f2; 
+}
+
+article { 
+    background: #f9f9f9; 
+    padding: 10px; 
+    margin-top: 10px; 
+    border-left: 4px solid #3182ce; 
+}
+
+.form-group { 
+    margin-bottom: 10px; 
+}
+
+input, select, textarea { 
+    width: 100%; 
+    padding: 8px; 
+    margin-top: 5px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+}
+
+button { 
+    background: #3182ce; 
+    color: white; 
+    padding: 8px 15px; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+}
+
+button:hover { 
+    background: #2b6cb0; 
+}
+
+footer { 
+    text-align: center; 
+    padding: 15px; 
+    color: #777; 
+    font-size: 0.9rem; 
+}
